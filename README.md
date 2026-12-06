@@ -1,3 +1,7 @@
+Project status: Archived
+
+This project is no longer actively maintained. The source code and documentation remain available for educational and reference purposes.
+
 # Suno Music Collection
 
 Music created with a paid [Suno.com](https://suno.com) license.
